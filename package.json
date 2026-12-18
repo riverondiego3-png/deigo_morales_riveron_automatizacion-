@@ -1,0 +1,11 @@
+{
+  "name": "portafolio-diego-morales",
+  "version": "1.0.0",
+  "description": "Portafolio y currículum web de Diego Morales Riverón",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "Diego Morales Riverón",
+  "license": "UNLICENSED"
+}

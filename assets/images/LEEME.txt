@@ -1,0 +1,5 @@
+Coloca aquí tus imágenes:
+
+  foto-perfil.jpg   (opcional) Foto cuadrada, 400x400 px o más, menos de 300 KB.
+                    Si el archivo no existe, la página simplemente no la muestra.
+  favicon.svg       Ya incluido (iniciales "DM"). Puedes reemplazarlo por el tuyo.
